@@ -1,0 +1,104 @@
+
+#title-section h1 ,
+#title-section h2 {
+        text-align:center;
+
+
+
+}
+#top{
+
+    background-color:rgb(241, 239, 243);
+    padding:15px;
+    /* margin:0px; */
+}
+#meme-form{
+margin:20px;
+padding:25px;
+text-align:center;
+
+  outline: none;
+
+}
+
+input{
+
+    width:100%;
+    height:27px;
+    padding:2px;
+      margin:2px;
+      text-align:left; 
+}
+button
+{
+    margin-top:15px;
+  padding: 10px;
+  color: rgb(0, 0, 2);
+  background-color: rgb(234, 234, 241);
+  float:right;
+}
+#memes-container{
+    /* memes container layout inspired from previous event handling exercise's box-container layout */
+
+/* set memes container to flex layout which allow memes to align in horizintal line */ 
+display:flex;
+/* force item to move to new line if space not fit */
+flex-wrap:wrap;
+padding:5px;
+}
+.image-frame{
+/* set image  and text container postion to relatives to allow chlids located relative to image frame */
+position:relative;
+border:5px  white;
+border-style:outset;
+margin:16px;
+margin:auto;
+
+}
+.image-top-text{
+    /* set top text postion to absolute to postion it to the top using the top property */
+    position:absolute;
+    /* set width to 100% allow us to  center the text in the middle of the image */
+    width:100%;
+        /* stick top text to the top */
+
+    top:0px;
+    text-align:center;
+}
+
+.image-bottom-text{
+        /* set top text postion to absolute to postion it to the bottom using the bottom property */
+    position:absolute;
+    /* stick bottom text to the bottom */
+    bottom:0px;
+        /* set width to 100% allow us to  center the text in the middle of the image */
+    width:100%;
+    text-align:center;
+
+
+
+}
+.image-frame h2{
+font-size:3em;   
+color:white;
+text-shadow: 4px -2px 0px rgba(0, 0, 0, 1);
+
+}
+.image-frame img{
+
+width:550px;
+height:420px;
+margin:1.5px;
+border:1.2px solid white;
+
+}
+
+/* add effect to image when hover over it */
+
+.image-frame img:hover{
+/* scale image size 10% larger then original size */
+ transform: scale(1.1);
+ /* make zoom effect slow over time using transform and ease */
+  transition: transform 0.3s ease;
+
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 3: Meme Generator </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    
+    <main>
+        
+        <!-- scetion top for form input -->
+<section id="top">
+<!-- Top title and sub  title -->
+     <div id="title-section">
+
+
+        <h1>I CAN HAZ MEMEZ?</h1>
+     <h2>Fill out the form to start creating memes!</h2>
+    </div>
+     <!-- add input form -->
+ <form id="meme-form" action="#" method="post">
+    <!-- image URL input field -->
+   <div>
+    <label for="image-url">Image URL</label>
+  <input type="text"
+  id="image-url"
+  name="image-url"
+  required
+  placeholder="What's the URL for your meme image?"
+
+  >
+    
+
+   </div>
+  <!-- top text input field -->
+<div>
+<label for="text-on-top">Text On Top</label>
+  <input type="text"
+  id="text-on-top"
+  name="text-on-top"
+  
+  placeholder="(Optional) What text do you wan on the top of the meme?"
+      >
+
+</div>
+
+<!-- bottom text input field -->
+
+<div>
+<label for="text-on-bottom">Text On Bottom</label>
+<input type="text"
+id="text-on-bottom"
+name="text-on-bottom"
+
+placeholder="(Optional) What text do you want to the bottom of the page?"
+>
+</div>
+
+<!-- add submit button -->
+ <button id="submit-btn" type="submit" >Add meme</button>
+
+
+
+ </form>
+
+  </section>
+    
+<section id="bottom">
+
+<!-- meme images main container -->
+<div id="memes-container">
+
+<div class="image-frame">
+<!-- <image src="photo.jpg"></image> -->
+
+<!-- to text div -->
+<div class="image-top-text">
+
+<!-- <h2>top text goes here</h2> -->
+</div>
+
+<!-- botoom text  -->
+<div class="image-bottom-text">
+
+<!-- <h2>bottom text goes here</h2> -->
+</div>
+
+</div>
+
+
+</div>
+
+</section>
+
+    </main>
+
+
+
+
+
+
+
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
